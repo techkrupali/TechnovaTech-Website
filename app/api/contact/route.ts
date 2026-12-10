@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import * as nodemailer from 'nodemailer'
 import { signatureAttachments, signatureHtml, signatureText } from '@/lib/email-signature'
 
-const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'hello.technovatechnologies@gmail.com'
+const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'technovatechnologiesss@gmail.com'
 
 /* The <select> posts a short code — map it back to the human label so both
    the notification and the visitor's confirmation read properly. */
@@ -175,7 +175,8 @@ export async function POST(request: NextRequest) {
     }
 
     const port = Number(process.env.SMTP_PORT || 465)
-    const smtpUser = process.env.SMTP_USER || CONTACT_EMAIL
+    // the mailbox we log in to send from; enquiries are delivered to CONTACT_EMAIL
+    const smtpUser = process.env.SMTP_USER || 'hello.technovatechnologies@gmail.com'
 
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST || 'smtp.titan.email',

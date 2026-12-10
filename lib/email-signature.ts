@@ -81,7 +81,7 @@ export type Signer = { name: string; role: string; email: string }
 export const FOUNDER: Signer = {
   name: "Krupali Vekariya",
   role: "Founder & CEO",
-  email: process.env.CONTACT_EMAIL || "hello.technovatechnologies@gmail.com",
+  email: process.env.CONTACT_EMAIL || "technovatechnologiesss@gmail.com",
 }
 
 /** The attachment that carries the logo. Spread into nodemailer sendMail(). */

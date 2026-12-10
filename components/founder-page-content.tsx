@@ -192,7 +192,7 @@ export default function FounderPageContent() {
               <Reveal y={16} delay={0.6} className="flex flex-wrap items-center justify-center gap-3">
                 <MagneticButton
                   as={Link}
-                  href="mailto:hello.technovatechnologies@gmail.com"
+                  href="mailto:technovatechnologiesss@gmail.com"
                   accent={ACCENT}
                   className="group relative overflow-hidden gap-2 px-6 py-3 rounded-full bg-foreground dark:bg-card text-background dark:text-foreground font-medium"
                 >
@@ -504,7 +504,7 @@ export default function FounderPageContent() {
                   </MagneticButton>
                   <MagneticButton
                     as={Link}
-                    href="mailto:hello.technovatechnologies@gmail.com"
+                    href="mailto:technovatechnologiesss@gmail.com"
                     glow={false}
                     className="group relative overflow-hidden gap-2 px-10 py-5 rounded-full border border-white/20 text-background dark:text-foreground text-lg hover:bg-white/10 transition-colors"
                   >

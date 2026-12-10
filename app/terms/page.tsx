@@ -106,7 +106,7 @@ const sections: Section[] = [
 
 const contactRows = [
   { label: "Company", value: "Technova Tech" },
-  { label: "Email", value: "hello.technovatechnologies@gmail.com", href: "mailto:hello.technovatechnologies@gmail.com" },
+  { label: "Email", value: "technovatechnologiesss@gmail.com", href: "mailto:technovatechnologiesss@gmail.com" },
   { label: "Phone", value: "+91 93167 34210", href: "tel:+919316734210" },
   { label: "Head Office", value: "R.K. World Tower, Rajkot, Gujarat, India" },
   { label: "Ahmedabad", value: "Titanium City Center Business Park, 380015" },

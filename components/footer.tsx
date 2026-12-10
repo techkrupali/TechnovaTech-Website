@@ -46,7 +46,7 @@ const offices = [
 ]
 
 const contactRows = [
-  { label: "Email", value: "hello.technovatechnologies@gmail.com", href: "mailto:hello.technovatechnologies@gmail.com" },
+  { label: "Email", value: "technovatechnologiesss@gmail.com", href: "mailto:technovatechnologiesss@gmail.com" },
   { label: "Call", value: "+91 93167 34210", href: "tel:+919316734210" },
   { label: "WhatsApp", value: "+91 91069 24543", href: "https://wa.me/919106924543" },
 ]

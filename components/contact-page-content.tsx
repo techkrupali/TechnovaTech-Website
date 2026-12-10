@@ -208,8 +208,8 @@ export default function ContactPageContent() {
               {[
                 {
                   label: "Email",
-                  value: "hello.technovatechnologies@gmail.com",
-                  href: "mailto:hello.technovatechnologies@gmail.com",
+                  value: "technovatechnologiesss@gmail.com",
+                  href: "mailto:technovatechnologiesss@gmail.com",
                   small: true,
                 },
                 { label: "Call", value: "+91 93167 34210", href: "tel:+919316734210" },
@@ -448,7 +448,7 @@ export default function ContactPageContent() {
               {/* direct lines */}
               <Reveal y={16} delay={0.2} className="mt-10 space-y-3">
                 <a
-                  href="mailto:hello.technovatechnologies@gmail.com"
+                  href="mailto:technovatechnologiesss@gmail.com"
                   className="group flex items-center gap-3 text-sm font-medium text-foreground"
                 >
                   <Mail className="h-4 w-4" style={{ color: ACCENT }} />

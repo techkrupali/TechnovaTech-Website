@@ -19,3 +19,8 @@ Renaming text in this repo cannot move these; each needs its own migration:
 
 2026-09-08 — contact details updated: email is now `hello.technovatechnologies@gmail.com`,
 phone/WhatsApp is `+91 93167 34210`. Office addresses unchanged.
+
+2026-12-10 — email is now `technovatechnologiesss@gmail.com` on the site, contact-form
+recipient, email signature and unsent pitch drafts. The SMTP login fallback (`SMTP_USER`) in
+the contact, outreach and replies routes still points at the old mailbox until the new
+account's credentials are set.
