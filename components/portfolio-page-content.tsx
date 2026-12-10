@@ -262,6 +262,23 @@ const projects: Project[] = [
     secondCta: "Google Play",
   },
   {
+    name: "Enthros",
+    image: "/projects/enthros.png",
+    category: "Business Websites",
+    about:
+      "Business website for a design and development studio that builds websites, online stores, apps and brands. It sets out six services with fixed starting prices and timelines, and gives visitors a short route to starting a project.",
+    features: [
+      "Service pages with fixed pricing",
+      "Selected-work portfolio showcase",
+      "Clear process & timelines",
+      "WhatsApp & email enquiry flow",
+      "Insights blog & FAQs",
+      "Fast, SEO-ready build",
+    ],
+    href: "https://www.enthros.com/",
+    cta: "Visit site",
+  },
+  {
     name: "Pet Care \u2014 Mobile App Design",
     category: "UI/UX Design",
     about:
@@ -475,6 +492,7 @@ const projectCategories = [
   "All",
   "SaaS & ERP",
   "E-commerce",
+  "Business Websites",
   "Custom Software",
   "UI/UX Design",
   "Education",
