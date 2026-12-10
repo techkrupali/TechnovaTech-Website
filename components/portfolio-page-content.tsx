@@ -382,6 +382,25 @@ const projects: Project[] = [
     secondCta: "Google Play",
   },
   {
+    name: "DhobiLite",
+    image: "/projects/dhobilite.png",
+    category: "On-Demand Services",
+    about:
+      "Doorstep laundry and dry cleaning for customers across India, Rajkot included. Customers book a pickup slot in the app, track the order live, and get their clothes back cleaned, ironed and packed within 48 hours.",
+    features: [
+      "Free doorstep pickup & delivery",
+      "Slot booking with OTP login",
+      "Live order tracking",
+      "Laundry, dry clean, shoe & sofa care",
+      "Prepaid plans & referral offers",
+      "48-hour turnaround",
+    ],
+    href: "https://www.dhobilite.com/laundry-and-dry-cleaning-rajkot",
+    cta: "Visit site",
+    secondHref: "https://apps.apple.com/in/app/dhobilite-dry-clean-laundry/id1128126966",
+    secondCta: "App Store",
+  },
+  {
     name: "Blossom — AI Plant Identifier",
     image: "/projects/blossom.jpg",
     category: "AI Tools",
@@ -463,6 +482,7 @@ const projectCategories = [
   "Productivity",
   "Kids Games",
   "Travel",
+  "On-Demand Services",
   "Social",
   "AI Tools",
 ]
