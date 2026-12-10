@@ -363,6 +363,25 @@ const projects: Project[] = [
     cta: "App Store",
   },
   {
+    name: "Gora Taxi",
+    image: "/projects/gora-taxi.jpg",
+    category: "Travel",
+    about:
+      "Outstation and local cab booking across India, plus a partner app that connects drivers, travel agents and fleet owners. Riders see a fixed, itemised fare before they book, and partners share trips on the same network.",
+    features: [
+      "One way, round trip & hourly cabs",
+      "Fixed fare with itemised taxes",
+      "₹0-advance booking & free cancellation",
+      "Verified, named drivers",
+      "Partner app for drivers & agents",
+      "Web bookings synced to the app",
+    ],
+    href: "https://gorataxi.com/",
+    cta: "Visit site",
+    secondHref: "https://play.google.com/store/apps/details?id=com.taxi.call_taxi_partner&hl=en_IN",
+    secondCta: "Google Play",
+  },
+  {
     name: "Blossom — AI Plant Identifier",
     image: "/projects/blossom.jpg",
     category: "AI Tools",
